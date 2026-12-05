@@ -1,0 +1,26 @@
+{
+  "name": "vivtron-unified-platform",
+  "version": "1.0.0",
+  "description": "Vivtron Unified Platform (EV + EVCS) with Role-Based Dashboards and Authentication",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue,cyan\" \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "build:all": "npm --prefix server install && npm --prefix client install && npm --prefix client run build",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "postinstall": "npm --prefix server install && npm --prefix client install",
+    "deploy": "npm run install:all && npm run build",
+    "seed": "npm --prefix server run seed",
+    "seed:mongo": "npm --prefix server run seed:mongo",
+    "start": "node server/src/server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

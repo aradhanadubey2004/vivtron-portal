@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/images/vivtron-ve-logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Vivtron - Electric Vehicles (EV) & Charging Solutions (EVCS). Ride the Spirit of Bharat." />
+    <title>Vivtron EVCS Portal | Login & Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --font-sans: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      }
+      body {
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      h1, h2, h3, h4, h5, h6, .font-heading {
+        font-family: var(--font-sans);
+        letter-spacing: -0.025em;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-800 min-h-screen antialiased selection:bg-[#4F9A00] selection:text-white">
+    <div id="root">
+      <div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:transparent;z-index:9999;">
+        <img src="/images/vivtron-emblem-clean.png" alt="Loading Vivtron" style="width:110px;height:110px;object-fit:contain;animation:vivtronPulse 1.8s ease-in-out infinite;filter:drop-shadow(0 8px 24px rgba(77,153,0,0.35));" />
+      </div>
+      <style>
+        @keyframes vivtronPulse {
+          0%, 100% { transform: scale(0.96); opacity: 0.85; }
+          50% { transform: scale(1.04); opacity: 1; filter: drop-shadow(0 10px 32px rgba(77,153,0,0.55)); }
+        }
+      </style>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

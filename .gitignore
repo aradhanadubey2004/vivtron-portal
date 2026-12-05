@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files
+server/.env
+.env
+.env.local
+
+# Build output
+client/dist/
+dist/
+
+# SQLite db & temp files
+server/src/db/*.db
+server/src/db/*.db-shm
+server/src/db/*.db-wal
+*.db
+*.db-shm
+*.db-wal
+*.backup*
+persistent_data/
+backups/
+.git_client_backup/
+client/.git_client_backup/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
